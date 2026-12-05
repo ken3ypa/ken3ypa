@@ -1,4 +1,4 @@
-# Hi, I'm Kensuke Yanase ([@ken3ypa](https://github.com/ken3ypa))
+# Hi, I'm ken3ypa ([@ken3ypa](https://github.com/ken3ypa))
 
 Software Engineer based in Tokyo, Japan.  
 Working primarily with **Ruby / Ruby on Rails**, **TypeScript / React**, **AI coding agents**.
